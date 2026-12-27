@@ -75,6 +75,7 @@ main{position:relative;min-height:100svh}
 .night{background:linear-gradient(180deg,#244B63,#1E4157);color:var(--ink)}.night>.in{padding-bottom:150px}
 .dawn{position:absolute;left:calc(var(--gut) - 74px);bottom:0;width:260px;height:150px;display:block;overflow:hidden}
 .note{padding:20px 22px;border-radius:20px;background:var(--fill);font-size:15.5px;line-height:2.05;color:var(--soft);text-wrap:pretty}
+.note p+p{margin-top:8px;font:600 1.06em/1.8 var(--fh);color:var(--ink)}
 .form{display:grid;gap:30px;margin-top:38px}.form label{display:block;font-size:14px;line-height:1.8;color:var(--mute);margin-bottom:2px}
 .field{display:block;width:100%;min-height:54px;border:0;border-bottom:1px solid var(--hair2);border-radius:0;background:none;color:var(--text);padding:10px 0;font:400 16.5px/2 var(--f);-webkit-appearance:none;appearance:none;transition:border-color .2s}
 .field:focus{outline:none;border-bottom-color:var(--ink);box-shadow:0 1px 0 0 var(--ink)}
